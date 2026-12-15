@@ -1,5 +1,3 @@
-import java.util.Arrays;
-
 public class BankAccount {
 	
 	protected  String firstName;
@@ -27,30 +25,33 @@ public class BankAccount {
 
     
     public void withdrawal(double moneyOut) {
-        if (moneyOut < 0.01 ) {
+        if (moneyOut < 0.01) {
             System.out.println("Cannot withdraw less than 1 cent");
         } else if (moneyOut > balance) {
             System.out.println("Cannot withdraw more than in balance");
         } else {
             balance = balance - moneyOut;
-            System.out.println("You have withdrawn: $" + moneyOut + ". \nYour new balance is: $" + balance};
+            System.out.println("You have withdrawn: $" + moneyOut + ". \nYour new balance is: $" + balance);
         }
+    }
 
     
     public void setFirstName(String firstName) {
-            if (accountID != 0) {
-            	this.firstName = firstName;
-                System.out.println("New First name: " + firstName);
-            } else {
-                System.out.println("Account does not exist"}
-            }
-
-    public void setLastName(String lastName) {
         if (accountID != 0) {
-            this.lastName = lastName;
-            System.out.println("New First name: " + lastName);
+            this.firstName = firstName;
+            System.out.println("New First name: " + firstName);
         } else {
-            System.out.println("Account does not exist"}
+            System.out.println("Account does not exist");
+        }
+    }
+
+    public void setLastName(String lastName){
+            if (accountID != 0) {
+                this.lastName = lastName;
+                System.out.println("New First name: " + lastName);
+            } else {
+                System.out.println("Account does not exist");
+            }
     }
 
     public void setAccountID(int accountID) {
@@ -58,7 +59,8 @@ public class BankAccount {
             this.accountID = accountID;
             System.out.println("New Account ID: " + accountID);
         } else {
-            System.out.println("Account ID cannot be a zero or a negative"};
+            System.out.println("Account ID cannot be a zero or a negative");
+        }
     }
 
     public double getBalance() {
@@ -88,7 +90,7 @@ public class BankAccount {
                 System.out.println("ACCOUNT DOES NOT EXIST");;
             }
 	}
-	
+
 }
 
 
