@@ -2,21 +2,24 @@ import java.util.Arrays;
 
 public class Main {
 	public static void main(String[] args) {
-		
+
+
 		System.out.println("SUPERCLASS");
 		BankAccount myBalanceSuper = new BankAccount("Jane", "Doe", 64091265);
-		System.out.println(Arrays.toString(myBalanceSuper.accountSummary()));
-		System.out.println(myBalanceSuper.setFirstName("John"));
-		System.out.println(myBalanceSuper.setLastName("Doe"));
-		System.out.println(myBalanceSuper.setAccountID(64521265));
-		System.out.println(myBalanceSuper.deposit(520.00));
-		System.out.println(myBalanceSuper.deposit(50.00));
-		System.out.println(myBalanceSuper.withdrawal(20.00));
+		myBalanceSuper.accountSummary();
+		myBalanceSuper.setFirstName("John");
+		myBalanceSuper.setLastName("Doe");
+		myBalanceSuper.setAccountID(64521265);
+		myBalanceSuper.deposit(520.00);
+		myBalanceSuper.deposit(50.00);
+		myBalanceSuper.withdrawal(20.00);
+
 		System.out.println(myBalanceSuper.getFirstName());
 		System.out.println(myBalanceSuper.getLastName());
 		System.out.println(myBalanceSuper.getAccountID());
 		System.out.println(myBalanceSuper.getBalance());
-		System.out.println(Arrays.toString(myBalanceSuper.accountSummary()));
+
+		myBalanceSuper.accountSummary();
 		
 		System.out.println("");
 
