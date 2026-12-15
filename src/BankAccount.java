@@ -1,6 +1,3 @@
-import java.util.Arrays;
-
-
 public class BankAccount {
 	
 	protected  String firstName;
@@ -30,7 +27,7 @@ public class BankAccount {
     public String withdrawal(double moneyOut) {
         try {
         	balance = balance - moneyOut;
-             return "You have withdrawm: $" + moneyOut + ". \nYour new balance is: $" + balance;
+             return "You have withdraw: $" + moneyOut + ". \nYour new balance is: $" + balance;
            
         } catch (Exception e) {
             return "ERROR Withdrawal Failed: " + e.getMessage();
@@ -63,7 +60,7 @@ public class BankAccount {
         }
     }
     
-    public String setAccontID(int accountID) {
+    public String setAccountID(int accountID) {
         try {
             if (accountID != 0) {
             	this.accountID = accountID;
@@ -76,16 +73,13 @@ public class BankAccount {
         }
     }
     
-    public String getBalance() {
-        try {
+    public Double getBalance() {
             if (accountID != 0) {
-                return "Account Balance: $" + balance;
+                return balance;
             } else {
-                return "Account does not exist";
+                system.out.printf
             }
-        } catch (Exception e) {
-            return "ERROR Failed to retrieve balance: " + e.getMessage();
-        }
+
     }
     public String getAccountID() {
         try {
@@ -146,3 +140,5 @@ public class BankAccount {
 	}
 	
 }
+
+
