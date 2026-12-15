@@ -15,7 +15,7 @@ public class BankAccount {
 		
 	
     public void deposit(double moneyIn) {
-        if (moneyIn > 0.01 ) {
+        if (moneyIn >= 0.01 ) {
             balance = moneyIn + balance;
             System.out.println("You have deposited: $" + moneyIn + ". \nYour new balance is: $" + balance);
         }  else {
@@ -48,18 +48,20 @@ public class BankAccount {
     public void setLastName(String lastName){
             if (accountID != 0) {
                 this.lastName = lastName;
-                System.out.println("New First name: " + lastName);
+                System.out.println("New Last name: " + lastName);
             } else {
                 System.out.println("Account does not exist");
             }
     }
 
     public void setAccountID(int accountID) {
-        if (accountID > 0) {
+        if (this.accountID == 0) {
+            System.out.println("Account does not exist");
+        } else if (accountID <= 0) {
+            System.out.println("Account ID cannot be zero or negative");
+        } else {
             this.accountID = accountID;
             System.out.println("New Account ID: " + accountID);
-        } else {
-            System.out.println("Account ID cannot be a zero or a negative");
         }
     }
 

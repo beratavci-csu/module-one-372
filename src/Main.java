@@ -1,5 +1,3 @@
-import java.util.Arrays;
-
 public class Main {
 	public static void main(String[] args) {
 
@@ -9,20 +7,22 @@ public class Main {
 
 		System.out.println("\n-- Summary --");
 		myBalanceSuper.accountSummary();
-		myBalanceSuper.setFirstName("John");
-		myBalanceSuper.setLastName("Doe");
+
 
 		System.out.println("\n-- Setters --");
+		myBalanceSuper.setFirstName("John");
+		myBalanceSuper.setLastName("Doe");
 		myBalanceSuper.setAccountID(64521265);
 		myBalanceSuper.deposit(520.00);
 		myBalanceSuper.deposit(50.00);
+		myBalanceSuper.deposit(-50.00);
 		myBalanceSuper.withdrawal(20.00);
 
 		System.out.println("\n-- Getters --");
-		System.out.println(myBalanceSuper.getFirstName());
-		System.out.println(myBalanceSuper.getLastName());
-		System.out.println(myBalanceSuper.getAccountID());
-		System.out.println(myBalanceSuper.getBalance());
+		System.out.println("First Name: " + myBalanceSuper.getFirstName());
+		System.out.println("Last Name: " + myBalanceSuper.getLastName());
+		System.out.println("Account ID: " + myBalanceSuper.getAccountID());
+		System.out.println("Balance: $" + myBalanceSuper.getBalance());
 
 		System.out.println("\n-- Summary --");
 		myBalanceSuper.accountSummary();
@@ -45,10 +45,10 @@ public class Main {
 		myBalanceSub.deposit(520.00);
 
 		System.out.println("\n-- Getters --");
-		System.out.println(myBalanceSub.getFirstName());
-		System.out.println(myBalanceSub.getLastName());
-		System.out.println(myBalanceSub.getAccountID());
-		System.out.println(myBalanceSub.getBalance());
+		System.out.println("First Name: " + myBalanceSub.getFirstName());
+		System.out.println("Last Name: " + myBalanceSub.getLastName());
+		System.out.println("Account ID: " + myBalanceSub.getAccountID());
+		System.out.println("Balance: $" + myBalanceSub.getBalance());
 
 		System.out.println("\n-- Summary --");
 		myBalanceSub.accountSummary();
@@ -72,10 +72,10 @@ public class Main {
 		myBalanceSubTwo.deposit(46.00);
 
 		System.out.println("\n-- Getters --");
-		System.out.println(myBalanceSubTwo.getFirstName());
-		System.out.println(myBalanceSubTwo.getLastName());
-		System.out.println(myBalanceSubTwo.getAccountID());
-		System.out.println(myBalanceSubTwo.getBalance());
+		System.out.println("First Name: " + myBalanceSubTwo.getFirstName());
+		System.out.println("Last Name: " + myBalanceSubTwo.getLastName());
+		System.out.println("Account ID: " + myBalanceSubTwo.getAccountID());
+		System.out.println("Balance: $" + myBalanceSubTwo.getBalance());
 
 		System.out.println("\n-- Summary --");
 		myBalanceSubTwo.accountSummary();

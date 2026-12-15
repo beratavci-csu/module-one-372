@@ -11,7 +11,7 @@ public class CheckingAccount extends BankAccount {
 	
     public void processWithdrawal (double moneyOut) {
 
-        if (moneyOut > 0.01) {
+        if (moneyOut >= 0.01) {
             balance = balance - moneyOut;
             if (balance >= 0) {
                 System.out.println("You have withdrawn: $" + moneyOut + ". \nYour new balance is: $" + balance);
@@ -25,18 +25,12 @@ public class CheckingAccount extends BankAccount {
     }
         }
 
-	
-	public void displayAccount() {
+
+    public void displayAccount() {
+        super.accountSummary();
         if (accountID != 0) {
-            System.out.println("First name: " + firstName);
-            System.out.println("Last name: " + lastName);
-            System.out.println("Account ID: " + accountID);
-            System.out.println("Account Balance: $" + balance);
-            System.out.println("Interest Rate: " + 100*interestRate + "%");
-        } else {
-            System.out.println("ACCOUNT DOES NOT EXIST");;
+            System.out.println("Interest Rate: " + 100 * interestRate + "%");
         }
-		
-	}
+    }
 	
 }
